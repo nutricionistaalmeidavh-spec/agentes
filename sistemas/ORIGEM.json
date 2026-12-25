@@ -1,0 +1,65 @@
+{
+  "sistemafinanceiro": {
+    "commit": "37b7bf66ed589e6ae509b99a47cd002717c62088",
+    "arquivos": 32,
+    "sha256": "5560e8ea2740f871f7a6e58dceaf511a20cfc63c4615d96e417f4b667f265b27",
+    "substituidos": [
+      "electron/services/open-document-suite.cjs",
+      "electron/services/open-format-service.cjs"
+    ]
+  },
+  "utilidades": {
+    "commit": "9414210529545fed1995a4dfc90efedf6a04918c",
+    "arquivos": 3,
+    "sha256": "92446960468550141ebcf2d7dfc5e99ea6dbed283670e283c7101e2d1d00801d"
+  },
+  "WppProspector": {
+    "commit": "c41a12d060e507ed0fc6150174a2378c3ca887e2",
+    "arquivos": 30,
+    "sha256": "9a6794c4dd08799d986a02836d036f41de1fb1d57fbb4b2ac8c01c65a1a55b59"
+  },
+  "OBRANAMAOCOMERCIAL": {
+    "commit": "89dea48572604c2faee239e75949ca0958f57b39",
+    "arquivos": 5,
+    "sha256": "9ccd8c8a2b5e3c764370b9cabe7da8d5ee09ee63d1b5ca843efab9fd1e1d08c2"
+  },
+  "Almoxarifado": {
+    "commit": "a16b1082a4e226956067c59df4402eaf2c8ca181",
+    "arquivos": 7,
+    "sha256": "6e52fede7b8305b39b06a546cf838d0eed2a79c6bdb14e71441db110be9a0a0b"
+  },
+  "CompatibilizaBIM": {
+    "commit": "499b5defbc7e6f6785315b6bc24090c6755e71e8",
+    "arquivos": 8,
+    "sha256": "46b87c53f0e9ad4e14e4f1331d2fd48358bae753ba732c668642e759656034d9"
+  },
+  "frota-e-manutencao": {
+    "commit": "94e07949f5d04d688180d75056ebe9a077cfee92",
+    "arquivos": 46,
+    "sha256": "85dc2d2bc149b982c09602f51cb5197ccb2da9950aeb9693762bd625dfa51417"
+  },
+  "PDV-ARTISYS": {
+    "commit": "d2265fd621737ba27046ff11478ad43cc76632ec",
+    "arquivos": 123,
+    "sha256": "0a0ea8005590ad9c959de9497ccfc7ee1f5525544c033ef0f738f0e1cab425ca",
+    "substituidos": [
+      "js/domains/printing/receipt-renderer.js",
+      "js/domains/finance/workspace-xlsx.js"
+    ]
+  },
+  "MercadoLivre": {
+    "commit": "767334bcadb71cb2910672574d92fb9cd3e8015a",
+    "arquivos": 25,
+    "sha256": "719d86ed0ff91e2c8b4546477d14643a07d4c3e2cba0e56234abd3e36233c701"
+  },
+  "sistema-barbearia": {
+    "commit": "6106591f146862876c62452188b9cc7a56e9dde1",
+    "arquivos": 23,
+    "sha256": "8519a8fed4c4c97994a8fdd43e27c6661f6dc6414cb79a088336543928dbf41b"
+  },
+  "locadoracarros": {
+    "commit": "ebf9aa146a85387fd23f8860a495de52de352fc4",
+    "arquivos": 8,
+    "sha256": "8f8e045799a994e603806331609ddb5886eff98ca56ea0386fb2a9723e7a42bc"
+  }
+}
