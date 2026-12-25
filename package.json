@@ -1,0 +1,26 @@
+{
+  "name": "@artisys/agentes",
+  "version": "0.1.0",
+  "description": "Ponte entre IA e as regras de negócio dos sistemas ArtiSys",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./conectores": "./src/conectores/index.mjs",
+    "./sistemas": "./src/sistemas.mjs"
+  },
+  "scripts": {
+    "test": "node --test \"testes/**/*.test.mjs\"",
+    "sistemas:atualizar": "node scripts/atualizar-sistemas.mjs",
+    "check": "node scripts/verificar-sintaxe.mjs"
+  },
+  "dependencies": {
+    "decimal.js": "10.6.0",
+    "papaparse": "5.7.2",
+    "saxes": "5.0.1"
+  }
+}

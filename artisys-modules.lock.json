@@ -1,0 +1,5 @@
+{
+  "origem": "https://github.com/nutricionistaalmeidavh-spec/utilidades",
+  "commit": "9414210529545fed1995a4dfc90efedf6a04918c",
+  "modulos": { "artisys-approvals": "0.1.0", "artisys-audit-log": "0.1.0" }
+}
